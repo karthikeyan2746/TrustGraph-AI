@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.9893422148209825,
+  "precision": 0.9764201500535906,
+  "recall": 0.98914223669924,
+  "f1": 0.982740021574973,
+  "roc_auc": 0.9996553318711998,
+  "false_positive_rate": 0.010569300984866683,
+  "confusion_matrix": {
+    "tn": 4119,
+    "fp": 44,
+    "fn": 20,
+    "tp": 1822
+  },
+  "train_rows": 17995,
+  "test_rows": 6005,
+  "trained_at": "2026-10-31T12:52:13.020601+00:00",
+  "data_note": "Synthetic data only; NOT validated on real-world transactions."
+}
