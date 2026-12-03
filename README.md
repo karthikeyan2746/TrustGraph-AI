@@ -145,15 +145,12 @@ cd frontend && npm run build                            # production build
 cd ai-service && python training/generate_dataset.py && python training/train_model.py && python training/evaluate_model.py
 ```
 
-## 23. Screenshots
 
-Capture screenshots after running the demo and add them under `docs/screenshots/` before publishing a portfolio copy. Avoid screenshots containing passwords, tokens, or other local secrets.
-
-## 24. Security considerations
+## 23. Security considerations
 
 See [docs/SECURITY.md](docs/SECURITY.md): architecture, auth flow, RBAC, authorisation workflow, data protection, limitations and a production hardening checklist.
 
-## 25. Limitations and future work
+## 24. Limitations and future work
 
 **Limitations:** synthetic training data (metrics are not real-world evidence); mock OTP delivery; client-supplied device/location demo signals; in-memory rate limiter and graph cache; no staff MFA; single-node design; no TLS termination or managed production secrets included in the local Compose stack. A successful build or dependency audit does not make this a production financial service.
 **Future:** real OTP/SMS/push provider, device attestation + IP geolocation, Redis rate limiting, model drift monitoring and retraining pipeline on governed real data, case SLAs and assignment, graph database for large networks, notification channels (email/SMS/WebSocket).
